@@ -1,5 +1,5 @@
 body {
-    width:100wh;
+    width:100vw;
     height:100vh;
     overflow-y: hidden;
     overflow-x: hidden;
@@ -10,7 +10,7 @@ main {
     background-size: cover;
     background-repeat: no-repeat;
     width:100%;
-    height:100wh;
+    height:100vh;
     position: relative;
     transition: .3s ease;
 }
@@ -25,8 +25,15 @@ img {
     background-position: center;
     background-size: contain;
     background-repeat: no-repeat;
-    width:210vh;
+    width:100vw;
     height:100vh;
+}
+.content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin:0;
+    padding: 0;
 }
 .logo {
     font-size: 10em;
@@ -35,37 +42,34 @@ img {
     width:400px;
     position: absolute;
     top:60px;
-    margin-left: 550px;
+    margin-left: 50px;
 }
-
 
 .button {
-    border-bottom-left-radius: 20px;
-    border-bottom-right-radius: 20px;
-    border-top-left-radius: 20px;
-    border-top-right-radius: 20px;
-    font-size: 2em;
+    position: absolute;
+    bottom: 170px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 140px;
+    height: 50px;
+    font-size: 1.5em;
     background-color: rgb(133, 133, 233);
     color: aliceblue;
-    position: absolute;
-    bottom:180px;
-   margin-left: 660px;
-    width:140px;
-    height: 50px;
-    
-
+    border-radius: 20px;
+    cursor: pointer;
 }
+
 .button:hover {
     background-color: rgb(87, 87, 131);
-    cursor: pointer;
     color: black;
 }
+
 .pop-up-info {
     position: absolute;
     bottom: 120px;
     margin-left: 750px;
-    width: 380px;
-    height: 320px;
+    width: 550px;
+    height: 480px;
     transform: translateX(-50%);
     background-color: rgb(240, 240, 240);
     border: 2px solid black;
@@ -85,48 +89,52 @@ img {
   
 .pop-up-info h2 {
     margin-top: 10px;
+    font-size: 2.5em;
 }
 span.info {
-    margin: 15px;
+    margin-top: 25px;
+    margin-left: 15px;
     text-align: justify;
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 20px;
+    font-size: 1.2em;
 
 }
 .info-button.continue-btn {
     position: absolute;
-    top: 294px;
-    left: 10px;
-    font-size: 0.8em;
+    top: 420px;
+    left: 5px;
+    font-size: 1em;
     cursor: pointer;
     border-bottom-left-radius: 20px;
     border-bottom-right-radius: 20px;
     border-top-left-radius: 20px;
     border-top-right-radius: 20px;
-    width: 120px;
-    height: 30px;
+    width: 140px;
+    height: 40px;
     background-color: rgb(251, 170, 184);
     color: blue;
     font-weight: bold;
 }
-.info-button.continue-btn:hover, .info-button.exit-btn:hover {
+.info-button.continue-btn:hover,.info-button.exit-btn:hover {
     background-color: blue;
     cursor: pointer;
     color: black;
 }
+
 .info-button.exit-btn {
     position: absolute;
-    top: 294px;
-    right: 10px;
-    font-size: 0.8em;
+    top: 420px;
+    right: 5px;
+    font-size: 1em;
     cursor: pointer;
     border-bottom-left-radius: 20px;
     border-bottom-right-radius: 20px;
     border-top-left-radius: 20px;
     border-top-right-radius: 20px;
-    width: 120px;
-    height: 30px;
+    width: 130px;
+    height: 40px;
      background-color: rgb(251, 170, 184);
     color: blue;
     font-weight: bold;
@@ -152,7 +160,7 @@ hr {
     transition-delay: 25s;
     z-index: 100;
 }
-.quiz-Section .quiz-box.active {
+.quiz-Section .quiz-box.active .add-question {
    opacity:1;
     pointer-events: auto;
     transform: scale(1);
@@ -221,6 +229,7 @@ hr {
     position: absolute;
     left: 400px;
     top:65px;
+    width: 120px;
 }
 .quiz-box{
     position: absolute;
@@ -275,3 +284,70 @@ h2.question-text {
     width:500px;
     font-size: 1.4em;
 }
+.add {
+ width: 130px;
+ height:80px;
+ padding-left: 200px;
+}
+a {
+    height: 50px;
+width: 130px;
+
+}
+.add-button.add-question-btn {
+     position: absolute;
+    top: 420px;
+    right: 200px;
+    font-size: 1em;
+    cursor: pointer;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    width: 150px;
+    height: 40px;
+     background-color: rgb(251, 170, 184);
+    color: blue;
+    font-weight: bold;
+    
+}
+.add-button.add-question-btn :hover {
+    text-decoration: none;
+     
+    cursor: pointer;
+    color: black;
+}
+.button1 {
+     position: absolute;
+    bottom: 670px;
+    left: 90%;
+    transform: translateX(-50%);
+    width: 170px;
+    height: 50px;
+    font-size: 1.5em;
+    background-color: rgb(133, 133, 233);
+    color: aliceblue;
+    border-radius: 10px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.button1:hover {
+    background-color: rgb(52, 52, 209);
+    color: black;
+    text-decoration: none;
+}
+a {
+    text-decoration: none;
+    color: whitesmoke;
+}
+.option.correct {
+    background-color: green;
+    color: white;
+}
+
+.option.wrong {
+    background-color: red;
+    color: white;
+}
+
