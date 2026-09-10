@@ -317,11 +317,11 @@ width: 130px;
     cursor: pointer;
     color: black;
 }
-.button1 {
-     position: absolute;
-    bottom: 670px;
-    left: 90%;
-    transform: translateX(-50%);
+.add-question-button {
+    position: absolute;
+    top: 24px;
+    right: 24px;
+    z-index: 2;
     width: 170px;
     height: 50px;
     font-size: 1.5em;
@@ -329,13 +329,11 @@ width: 130px;
     color: aliceblue;
     border-radius: 10px;
     cursor: pointer;
-    text-decoration: none;
 }
 
-.button1:hover {
+.add-question-button:hover {
     background-color: rgb(52, 52, 209);
     color: black;
-    text-decoration: none;
 }
 a {
     text-decoration: none;
@@ -349,5 +347,135 @@ a {
 .option.wrong {
     background-color: red;
     color: white;
+}
+
+@media (max-width: 700px) {
+    body {
+        width: 100%;
+        min-height: 100svh;
+    }
+
+    main,
+    img {
+        height: 100svh;
+    }
+
+    img {
+        object-fit: cover;
+    }
+
+    .logo {
+        top: 80px;
+        left: 50%;
+        width: auto;
+        margin-left: 0;
+        transform: translateX(-50%);
+        font-size: clamp(4rem, 20vw, 7rem);
+    }
+
+    .button {
+        bottom: 70px;
+    }
+
+    .add-question-button {
+        top: 16px;
+        right: 16px;
+        width: auto;
+        min-width: 132px;
+        height: 44px;
+        padding: 0 12px;
+        font-size: 1rem;
+    }
+
+    .pop-up-info {
+        top: 50%;
+        right: 16px;
+        bottom: auto;
+        left: 16px;
+        width: auto;
+        height: auto;
+        max-height: calc(100svh - 32px);
+        margin-left: 0;
+        padding: 12px 16px 76px;
+        box-sizing: border-box;
+        transform: translateY(-50%);
+        overflow-y: auto;
+    }
+
+    .pop-up-info h2 {
+        font-size: 1.8rem;
+    }
+
+    span.info {
+        margin: 14px 0 0;
+        gap: 10px;
+        font-size: 1rem;
+    }
+
+    .info-button.continue-btn,
+    .info-button.exit-btn {
+        top: auto;
+        bottom: 16px;
+        width: 125px;
+    }
+
+    .quiz-box {
+        top: 50%;
+        bottom: auto;
+        width: calc(100vw - 24px);
+        max-width: 500px;
+        height: min(540px, calc(100svh - 24px));
+        min-height: 0;
+        margin-left: 0;
+        padding: 16px;
+        box-sizing: border-box;
+    }
+
+    .quiz-website {
+        top: 16px;
+        left: 16px;
+        width: auto;
+        margin-left: 0;
+        font-size: clamp(1.25rem, 6vw, 2rem);
+    }
+
+    .score {
+        top: 16px;
+        right: 16px;
+        left: auto;
+        width: auto;
+        margin-top: 0;
+        font-size: 0.85rem;
+    }
+
+    hr {
+        width: 100%;
+        margin-top: 64px;
+        box-sizing: border-box;
+    }
+
+    h2.question-text {
+        position: static;
+        width: auto;
+        margin: 24px 0 0;
+        font-size: clamp(1.05rem, 4.5vw, 1.4rem);
+        text-align: left;
+    }
+
+    .option-list {
+        margin-top: 24px;
+    }
+
+    p {
+        margin-left: 0;
+    }
+
+    .timer {
+        top: auto;
+        right: 16px;
+        bottom: 16px;
+        left: auto;
+        font-size: 1rem;
+    }
 }
 

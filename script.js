@@ -15,7 +15,65 @@ const timerText = document.getElementById("timer");
 const counterText = document.getElementById("question-counter");
 
 
-let questions = JSON.parse(localStorage.getItem("questions")) || [];
+const defaultQuestions = [
+    {
+        question: "What is the capital of France?",
+        options: ["A. Paris", "B. London", "C. Rome", "D. Berlin"],
+        answer: "A. Paris"
+    },
+    {
+        question: "Which planet is known as the Red Planet?",
+        options: ["A. Venus", "B. Mars", "C. Jupiter", "D. Mercury"],
+        answer: "B. Mars"
+    },
+    {
+        question: "How many sides does a triangle have?",
+        options: ["A. Two", "B. Three", "C. Four", "D. Five"],
+        answer: "B. Three"
+    },
+    {
+        question: "Which language is used to style web pages?",
+        options: ["A. HTML", "B. Python", "C. CSS", "D. SQL"],
+        answer: "C. CSS"
+    },
+    {
+        question: "What is AI?",
+        options: ["A. Artificial Intelligence", "B. Automatic Internet", "C. Advanced Input", "D. Applied Information"],
+        answer: "A. Artificial Intelligence"
+    },
+    {
+        question: "Which ocean is the largest?",
+        options: ["A. Atlantic Ocean", "B. Indian Ocean", "C. Arctic Ocean", "D. Pacific Ocean"],
+        answer: "D. Pacific Ocean"
+    },
+    {
+        question: "Which gas do plants absorb from the air?",
+        options: ["A. Oxygen", "B. Nitrogen", "C. Carbon dioxide", "D. Hydrogen"],
+        answer: "C. Carbon dioxide"
+    },
+    {
+        question: "What is the largest mammal?",
+        options: ["A. Elephant", "B. Blue whale", "C. Giraffe", "D. Hippopotamus"],
+        answer: "B. Blue whale"
+    },
+    {
+        question: "Which device is used to type text on a computer?",
+        options: ["A. Monitor", "B. Printer", "C. Keyboard", "D. Speaker"],
+        answer: "C. Keyboard"
+    },
+    {
+        question: "How many days are there in a week?",
+        options: ["A. Five", "B. Six", "C. Seven", "D. Eight"],
+        answer: "C. Seven"
+    }
+];
+
+let questions = JSON.parse(localStorage.getItem("questions"));
+
+if (!Array.isArray(questions) || questions.length === 0) {
+    questions = defaultQuestions;
+    localStorage.setItem("questions", JSON.stringify(questions));
+}
 let currentIndex = 0;
 let score = 0;
 let time = 10;
