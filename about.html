@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz CMS</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+   
+    <div class="question">
+    <h2>Manage Questions</h2>
+</div>
+   <div class="questions"></div> 
+   <h3>All Questions</h3> 
+   <ul id="questionList"></ul>
+ </div> 
+ <div id="preview"></div>
+
+   <textarea id="questionBox" rows="4" cols="40" placeholder="Enter your question"></textarea>
+
+
+    <input type="text" id="opt1" placeholder="Option A">
+    <input type="text" id="opt2" placeholder="Option B">
+    <input type="text" id="opt3" placeholder="Option C">
+    <input type="text" id="opt4" placeholder="Option D">
+
+    <select id="correct">
+        <option value="">Select Correct Answer</option>
+        <option value="A">Option A</option>
+        <option value="B">Option B</option>
+        <option value="C">Option C</option>
+        <option value="D">Option D</option>
+    </select>
+
+<button class="button1" type="button" onclick="addQuestion()">Add Question</button>
+
+<button class="button3" type="button" onclick="goToQuiz()">Go to Quiz</button>
+
+
+<script src="script1.js" defer></script>
+
+</body>
+</html>
